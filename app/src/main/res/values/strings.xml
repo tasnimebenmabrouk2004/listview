@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">listview</string>
+    <string-array name="pays">
+        <item>tunisie</item>
+        <item>marroc</item>
+        <item>marroc</item>
+        <item>marroc</item>
+        <item>marroc</item>
+    </string-array>
+</resources>
